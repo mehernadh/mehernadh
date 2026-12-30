@@ -130,7 +130,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><strong>🤝 Community &amp; leadership</strong></summary>
 
 - **Chapter Lead · The Hackers Meetup Hyderabad**<br>
@@ -144,7 +144,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><strong>🎤 Speaking, panels &amp; jury service</strong></summary>
 
 - **Speaker** · I delivered two sessions each at the Telangana Police Department and VNR VJIET, and one each at SecurityBoat Hyderabad, Osmania College and Vasavi College.
