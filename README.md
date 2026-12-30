@@ -1,27 +1,21 @@
-### Hello, I am Mehernadh 👋
-
----
+## Hello, I am Mehernadh 👋
 
 ![A hooded cat at a laptop surrounded by a CTF flag and cybersecurity tools](./assets/cyber-banner.svg)
 
----
-
 ![THM Hyderabad · Chapter Lead](./assets/chapter.svg)
-[![40+ CTF challenges built](./assets/challenges.svg)](https://github.com/mehernadh/seasides-offline-ctf26)
-[![2 publications](./assets/publications.svg)](https://github.com/mehernadh/My-Research-Paper-Work)
+[![40+ CTF challenges developed](./assets/challenges.svg)](https://github.com/mehernadh/seasides-offline-ctf26)
+[![2 research publications](./assets/publications.svg)](https://github.com/mehernadh/My-Research-Paper-Work)
 
-### 👨‍💻 About me
+## 👨‍💻 About me
 
-👾 I’m **Karumuri Mehernadh**. I go by `Meherx0111`.  
-💼 I’m an Associate 2 in Cyber Security at **RSM US LLP**. I work on cyber risk, security audits and penetration testing.  
-📍 I lead **The Hackers Meetup Hyderabad** and organize monthly cybersecurity meetups.  
-🧩 I’m a CTF developer at the **Seasides Information Security Conference**.  
-🚩 I’ve built **40+ CTF challenges** across OSINT, web security, cloud, Kubernetes and PWN.  
-🎤 I’ve delivered cybersecurity sessions at the Telangana Police Department, SecurityBoat Hyderabad, Osmania College, VNR VJIET and Vasavi College.
+- I’m **Karumuri Mehernadh**. I go by `Meherx0111`.
+- I’m an **Associate 2 in Cyber Security** at **RSM US LLP**. I work on cyber risk, security audits and penetration testing.
+- I lead **The Hackers Meetup Hyderabad** and organize monthly cybersecurity meetups.
+- I’m a CTF developer at the **Seasides Information Security Conference**.
+- I’ve developed **40+ CTF challenges** across OSINT, web security, cloud, Kubernetes and PWN.
+- I’ve delivered cybersecurity sessions at the Telangana Police Department, SecurityBoat Hyderabad, Osmania College, VNR VJIET and Vasavi College.
 
----
-
-### 🚩 Explore my CTF repositories
+## 🚩 Explore my CTF repositories
 
 - [Seasides Offline CTF 2026](https://github.com/mehernadh/seasides-offline-ctf26)
 - [THM × Salesforce CTF](https://github.com/mehernadh/THMxSFDC-CTF)
@@ -29,13 +23,11 @@
 - [VNR VJIET · w4rz0n3 CTF](https://github.com/mehernadh/VNR-w4rz0n3-CTF)
 - [VigilantX CTF](https://github.com/mehernadh/VigilantX-CTF)
 
-#### 🛠️ CTF templates
+### 🛠️ CTF templates
 
 - [CTFd hosting template](https://github.com/mehernadh/CTFd-Template)
 
----
-
-### 🧰 Skills
+## 🧰 Skills
 
 <details>
 <summary><strong>🛡️ Cyber risk &amp; governance</strong></summary>
@@ -116,9 +108,7 @@
 
 </details>
 
----
-
-### 📚 Beyond the code
+## 📚 Beyond the code
 
 <details>
 <summary><strong>🎓 Certifications</strong></summary>
@@ -135,20 +125,21 @@
 <details>
 <summary><strong>🏆 Achievements</strong></summary>
 
-**Runner-up · Guardians of the Grid Hackathon**
-
-My team and I built an **AI-powered web application vulnerability scanner** and placed second at the hackathon organized by the University of San Diego and GradRight.
+- **Runner-up · Guardians of the Grid Hackathon**<br>
+  My team and I built an **AI-powered web application vulnerability scanner** and placed second at the hackathon organized by the University of San Diego and GradRight.
 
 </details>
 
 <details open>
 <summary><strong>🤝 Community &amp; leadership</strong></summary>
 
-- **Chapter Lead · The Hackers Meetup Hyderabad**  
+- **Chapter Lead · The Hackers Meetup Hyderabad**<br>
   I lead the Hyderabad chapter and organize monthly meetups and CTF competitions.
-- **CTF Developer · Seasides Information Security Conference**  
+
+- **CTF Developer · Seasides Information Security Conference**<br>
   I developed challenges for the [offline CTF](https://github.com/mehernadh/seasides-offline-ctf26).
-- **Founder & Former Student Coordinator · VJ Garuda Vigilance Club, VNR VJIET**  
+
+- **Founder & Former Student Coordinator · VJ Garuda Vigilance Club, VNR VJIET**<br>
   I founded and led the college’s cybersecurity club.
 
 </details>
@@ -157,14 +148,14 @@ My team and I built an **AI-powered web application vulnerability scanner** and 
 <summary><strong>🎤 Speaking, panels &amp; jury service</strong></summary>
 
 - **Speaker** · I delivered two sessions each at the Telangana Police Department and VNR VJIET, and one each at SecurityBoat Hyderabad, Osmania College and Vasavi College.
+
 - **Panel member** · Anurag University
+
 - **Jury member** · Nala Narsimha Reddy Engineering College
 
 </details>
 
----
-
-### 📬 Connect with me
+## 📬 Connect with me
 
 Building a CTF or interested in speaking at a Hyderabad meetup? I’d love to hear from you.
 
@@ -172,4 +163,3 @@ Building a CTF or interested in speaking at a Hyderabad meetup? I’d love to he
 [![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/karumuri-mehernadh/)
 [![Email](./assets/email.svg)](mailto:karumurimehernadh02@gmail.com)
 [![Repositories](./assets/repositories.svg)](https://github.com/mehernadh?tab=repositories)
-"# mehernadh" 

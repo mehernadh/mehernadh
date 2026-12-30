@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="115" height="24" viewBox="0 0 115 24">
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="24" viewBox="0 0 216 24">
   <title>Publications – 2</title>
   <clipPath id="edge"><rect width="100%" height="24" rx="3"/></clipPath>
   <g clip-path="url(#edge)">
-    <rect width="89" height="24" fill="#4a5059"/>
-    <rect x="89" width="26" height="24" fill="#126b9d"/>
+    <rect width="178" height="24" fill="#4a5059"/>
+    <rect x="178" width="38" height="24" fill="#126b9d"/>
   </g>
   <g fill="white" font-family="Arial,Helvetica,sans-serif" font-size="12" text-anchor="middle">
-    <text x="44.5" y="16">Publications</text>
-    <text x="102" y="16" font-weight="bold">2</text>
+    <path d="M20 7Q16 4 11 6v12q5-2 9 1 4-3 9-1V6q-5-2-9 1v12" stroke="#89d4ff" fill="none" stroke-linejoin="round" stroke-width="1.5"/>
+    <text x="100" y="16">Research publications</text>
+    <text x="197" y="16" font-weight="bold">2</text>
   </g>
 </svg>
