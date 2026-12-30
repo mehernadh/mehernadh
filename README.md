@@ -3,7 +3,7 @@
 ![A hooded cat at a laptop surrounded by a CTF flag and cybersecurity tools](./assets/cyber-banner.svg)
 
 ![THM Hyderabad · Chapter Lead](./assets/chapter.svg)
-[![40+ CTF challenges developed](./assets/challenges.svg)](https://github.com/mehernadh/seasides-offline-ctf26)
+![40+ CTF challenges developed](./assets/challenges.svg)
 [![2 research publications](./assets/publications.svg)](https://github.com/mehernadh/My-Research-Paper-Work)
 
 ## 👨‍💻 About me
