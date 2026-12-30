@@ -171,5 +171,4 @@ Building a CTF or interested in speaking at a Hyderabad meetup? I’d love to he
 [![Website](./assets/website.svg)](https://mehernadh.netlify.app/)
 [![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/karumuri-mehernadh/)
 [![Email](./assets/email.svg)](mailto:karumurimehernadh02@gmail.com)
-[![Repositories](./assets/repositories.svg)](https://github.com/mehernadh?tab=repositories)
-"# mehernadh" 
+[![Repositories](./assets/repositories.svg)](https://github.com/mehernadh?tab=repositories) 
