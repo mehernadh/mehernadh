@@ -1,4 +1,4 @@
-## Hello, I am Mehernadh 👋
+## Hello, I'm Mehernadh 👋
 
 ![A hooded cat at a laptop surrounded by a CTF flag and cybersecurity tools](./assets/cyber-banner.svg)
 
@@ -9,11 +9,11 @@
 ## 👨‍💻 About me
 
 - I’m **Karumuri Mehernadh**. I go by `Meherx0111`.
-- I’m an **Associate 2 in Cyber Security** at **RSM US LLP**. I work on cyber risk, security audits and penetration testing.
+- I’m an **Associate 2 in Cyber Security** at **RSM US LLP**. I work as an Cybersecurity consultant providing GRC and penetration testing services.
 - I lead **The Hackers Meetup Hyderabad** and organize monthly cybersecurity meetups.
-- I’m a CTF developer at the **Seasides Information Security Conference**.
-- I’ve developed **40+ CTF challenges** across OSINT, web security, cloud, Kubernetes and PWN.
-- I’ve delivered cybersecurity sessions at the Telangana Police Department, SecurityBoat Hyderabad, Osmania College, VNR VJIET and Vasavi College.
+- I’m on of the CTF developer at the **Seasides Information Security Conference**.
+- I’ve developed CTF challenges across OSINT, web security, cloud, Kubernetes and PWN.
+- I’ve delivered sessions at the Telangana Police Department, SecurityBoat Hyderabad, Osmania College, VNR VJIET, Vasavi College and Anurag University.
 
 ## 🚩 Explore my CTF repositories
 
@@ -115,7 +115,7 @@
 
 - [SailPoint Certified IdentityIQ Associate](https://verify.skilljar.com/c/tpy3kkrf6n8z)
 - [ServiceNow Certified System Administrator](https://drive.google.com/file/d/1U-q2ftQH4_4LqVe7_0BSFEByqj33MHMS/view?usp=sharing)
-- ServiceNow Certified Implementation Specialist – Risk and Compliance
+- ServiceNow Certified Implementation Specialist - Risk and Compliance
 - [Certified Ethical Hacker (CEH v12)](https://drive.google.com/file/d/10zILY-H76m4FSUnuEcLu4cEGpIaTEzmp/view?usp=drivesdk)
 - [AWS Certified Cloud Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/3319a09d3cae4333b1320bfd9b535ff7)
 - [Post Graduate Program in Cyber Security](https://success.simplilearn.com/fd641437-81d4-4183-9c74-1c2c4495356b#acc.MkLjTcVN)
@@ -131,13 +131,13 @@
 </details>
 
 <details>
-<summary><strong>🤝 Community &amp; leadership</strong></summary>
+<summary><strong>🤝 Community Work</strong></summary>
 
 - **Chapter Lead · The Hackers Meetup Hyderabad**<br>
-  I lead the Hyderabad chapter and organize monthly meetups and CTF competitions.
+  I lead the Hyderabad chapter, organizing monthly meetups and CTF competitions.
 
 - **CTF Developer · Seasides Information Security Conference**<br>
-  I developed challenges for the [offline CTF](https://github.com/mehernadh/seasides-offline-ctf26).
+  I developed challenges for the Offline CTF at Seasides Goa 2026.
 
 - **Founder & Former Student Coordinator · VJ Garuda Vigilance Club, VNR VJIET**<br>
   I founded and led the college’s cybersecurity club.
@@ -145,9 +145,9 @@
 </details>
 
 <details>
-<summary><strong>🎤 Speaking, panels &amp; jury service</strong></summary>
+<summary><strong>🎤 My Sessions</strong></summary>
 
-- **Speaker** · I delivered two sessions each at the Telangana Police Department and VNR VJIET, and one each at SecurityBoat Hyderabad, Osmania College and Vasavi College.
+- **Speaker** · I delivered two sessions each at the Telangana Police Department and VNR VJIET, one each at SecurityBoat Hyderabad, Osmania College and Vasavi College.
 
 - **Panel member** · Anurag University
 
@@ -157,7 +157,7 @@
 
 ## 📬 Connect with me
 
-Building a CTF or interested in speaking at a Hyderabad meetup? I’d love to hear from you.
+Interested in speaking or volunteering at The Hackers Meetup Hyderabad? I’d love to hear from you.
 
 [![Website](./assets/website.svg)](https://mehernadh.netlify.app/)
 [![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/karumuri-mehernadh/)
