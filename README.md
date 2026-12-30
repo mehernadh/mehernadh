@@ -32,50 +32,50 @@
 <details>
 <summary><strong>🛡️ Cyber risk &amp; governance</strong></summary>
 
-- NIST CSF risk and maturity assessments
-- Cybersecurity policies and procedures
-- Third-party risk management (TPRM) audits, due diligence and assessments
+- `NIST CSF risk and maturity assessments`
+- `Cybersecurity policies and procedures`
+- `Third-party risk management (TPRM) audits, due diligence and assessments`
 
 </details>
 
 <details>
 <summary><strong>📋 Audit &amp; assurance</strong></summary>
 
-- FFIEC IT audits and risk assessments
-- Information and cybersecurity audits
-- Vulnerability and patch management audits
-- Microsoft Security, Privacy and Assurance (SSPA) assessments
-- Incident response audits
+- `FFIEC IT audits and risk assessments`
+- `Information and cybersecurity audits`
+- `Vulnerability and patch management audits`
+- `Microsoft Security, Privacy and Assurance (SSPA) assessments`
+- `Incident response audits`
 
 </details>
 
 <details>
 <summary><strong>💼 Business development &amp; leadership</strong></summary>
 
-- Prepared proposals for client engagements
-- Drafted statements of work (SOWs)
-- Participated in client risk reviews before contract sign-off
-- Helped prepare project budgets and schedule team hours
+- `Prepared proposals for client engagements`
+- `Drafted statements of work (SOWs)`
+- `Participated in client risk reviews before contract sign-off`
+- `Helped prepare project budgets and schedule team hours`
 
 </details>
 
 <details>
 <summary><strong>📚 Frameworks &amp; standards</strong></summary>
 
-- OWASP Top 10
-- NIST CSF 2.0
-- SOC 2
-- FFIEC
-- MITRE ATT&CK
+- `OWASP Top 10`
+- `NIST CSF 2.0`
+- `SOC 2`
+- `FFIEC`
+- `MITRE ATT&CK`
 
 </details>
 
 <details>
 <summary><strong>🎯 Penetration testing</strong></summary>
 
-- Internal penetration testing
-- External penetration testing
-- External vulnerability assessment
+- `Internal penetration testing`
+- `External penetration testing`
+- `External vulnerability assessment`
 
 </details>
 
